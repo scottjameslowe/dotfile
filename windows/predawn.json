@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Predawn",
+      "background": "#282828",
+      "foreground": "#F1F1F1",
+      "cursorColor": "#F18260",
+      "selectionBackground": "#4C4C4C",
+      "black": "#282828",
+      "red": "#CF5340",
+      "green": "#B4D388",
+      "yellow": "#ECEC89",
+      "blue": "#92BFBF",
+      "purple": "#C5A3D9",
+      "cyan": "#BDDCDC",
+      "white": "#D0D0D0",
+      "brightBlack": "#777777",
+      "brightRed": "#F18260",
+      "brightGreen": "#C8E3A0",
+      "brightYellow": "#F4F4A8",
+      "brightBlue": "#A9D1D1",
+      "brightPurple": "#D9B8E8",
+      "brightCyan": "#D5EAEA",
+      "brightWhite": "#F1F1F1"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Ghostty. Reload with Ctrl+Shift+comma.
+
+font-family = JetBrainsMono Nerd Font
+font-size = 12
+window-padding-x = 4
+window-padding-y = 2
+copy-on-select = clipboard
+confirm-close-surface = false
+
+# Predawn, matching vim/colors/predawn.vim
+background = #282828
+foreground = #f1f1f1
+cursor-color = #f18260
+selection-background = #4c4c4c
+selection-foreground = #f1f1f1
+palette = 0=#282828
+palette = 1=#cf5340
+palette = 2=#b4d388
+palette = 3=#ecec89
+palette = 4=#92bfbf
+palette = 5=#c5a3d9
+palette = 6=#bddcdc
+palette = 7=#d0d0d0
+palette = 8=#777777
+palette = 9=#f18260
+palette = 10=#c8e3a0
+palette = 11=#f4f4a8
+palette = 12=#a9d1d1
+palette = 13=#d9b8e8
+palette = 14=#d5eaea
+palette = 15=#f1f1f1
+
+# Same keys as windows/install.ps1 sets in Windows Terminal.
+keybind = alt+shift+equal=new_split:right
+keybind = alt+shift+minus=new_split:down
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:down
+keybind = alt+k=goto_split:up
+keybind = alt+l=goto_split:right
