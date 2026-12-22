@@ -1,0 +1,60 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Only the modules listed here run, which keeps the prompt fast.
+add_newline = false
+command_timeout = 500
+format = "$directory$git_branch$git_state$git_status$python$kubernetes$cmd_duration$status$line_break$character"
+
+[directory]
+style = "bold #92bfbf"
+truncation_length = 4
+truncate_to_repo = true
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#f18260"
+
+[git_status]
+format = '([$all_status$ahead_behind]($style) )'
+style = "#ecec89"
+
+[python]
+format = '[(\($virtualenv\) )]($style)'
+style = "#777777"
+detect_extensions = []
+detect_files = []
+
+# Kubernetes context: grey for test-like clusters, red for everything else on
+# EKS and for anything named prod. EKS ARNs are shortened to the cluster name
+# plus the last four digits of the account.
+[kubernetes]
+disabled = false
+format = '[$context(/$namespace)]($style) '
+style = "#777777"
+
+[[kubernetes.contexts]]
+context_pattern = 'arn:aws:eks:[\w-]+:\d+(?P<acct>\d{4}):cluster/(?P<cluster>.*(test|dev|stag|sandbox).*)'
+context_alias = "$cluster·$acct"
+
+[[kubernetes.contexts]]
+context_pattern = 'arn:aws:eks:[\w-]+:\d+(?P<acct>\d{4}):cluster/(?P<cluster>.+)'
+context_alias = "$cluster·$acct"
+style = "bold red"
+
+[[kubernetes.contexts]]
+context_pattern = '.*prod.*'
+style = "bold red"
+
+[cmd_duration]
+min_time = 3000
+format = "[$duration]($style) "
+style = "#777777"
+
+[status]
+disabled = false
+format = "[✗ $status]($style) "
+style = "bold red"
+
+[character]
+success_symbol = "[❯](bold #f18260)"
+error_symbol = "[❯](bold red)"
