@@ -58,3 +58,30 @@ nnoremap <leader>/ :nohlsearch<CR>
 
 " disable auto-comments
 autocmd FileType * setlocal formatoptions-=c formatoptions-=r formatoptions-=o
+
+
+" trim trailing whitespace from javascript files
+autocmd BufWritePre *.js :%s/\s\+$//e
+autocmd BufWritePre *.json :%s/\s\+$//e
+
+
+" use javascript syntax highlighting for json files
+autocmd BufNewFile,BufRead *.json set ft=javascript
+
+
+" mappings
+nmap <CR> O<Esc>j
+nmap <silent> <C-D> :NERDTreeToggle<CR>		" NERDtree
+map <C-S-j> ddkkp				" Ctrl-Shift Down (k) to move a line below the line below it
+map <C-S-k> ddp					" Ctrl-Shift Up (k) to move a line up
+map <Enter> i<Enter><Esc>			" Enter inserts new line
+
+map <up> <nop>
+map <down> <nop>
+map <left> <nop>
+map <right> <nop>
+
+imap <up> <nop>
+imap <down> <nop>
+imap <left> <nop>
+imap <right> <nop>
